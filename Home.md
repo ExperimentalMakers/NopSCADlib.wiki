@@ -1,1 +1,1 @@
-Welcome to the NopSCADlib wiki!
+Ceský návod na použití NopSCADlib.
